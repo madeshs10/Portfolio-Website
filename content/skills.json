@@ -1,0 +1,25 @@
+{
+  "programming": [
+    { "name": "JavaScript", "percent": "75%" },
+    { "name": "Python", "percent": "70%" },
+    { "name": "Java", "percent": "60%" }
+  ],
+  "itconstructs": [
+    { "name": "DBMS", "percent": "80%" },
+    { "name": "DS & Algorithms", "percent": "70%" },
+    { "name": "OOP", "percent": "75%" },
+    { "name": "Operating Systems", "percent": "65%" }
+  ],
+  "technologies": [
+    { "name": "React", "percent": "65%" },
+    { "name": "NodeJS", "percent": "60%" },
+    { "name": "MySQL", "percent": "75%" },
+    { "name": "Power BI & Tableau", "percent": "70%" },
+    { "name": "Git", "percent": "72%" }
+  ],
+  "webdev": [
+    { "name": "HTML", "percent": "90%" },
+    { "name": "CSS", "percent": "85%" },
+    { "name": "JavaScript (DOM)", "percent": "75%" }
+  ]
+}

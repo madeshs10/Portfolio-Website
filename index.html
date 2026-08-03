@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Madesh S — B.Tech IT Student at Velammal Engineering College. Web Developer, Data Science Enthusiast. Portfolio showcasing projects and skills." />
+  <title>Madesh S — Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/img/letter-m.png" />
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css" />
+  <link rel="stylesheet" href="assets/newcss.css" />
+</head>
+
+<body>
+  <canvas id="bg-canvas"
+    style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;"></canvas>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">Madesh S</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active-link">
+              <i class="uil uil-estate nav__icon"></i>Home
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">
+              <i class="uil uil-user nav__icon"></i>About
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#skills" class="nav__link">
+              <i class="uil uil-chart-bar nav__icon"></i>Skills
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#qualification" class="nav__link">
+              <i class="uil uil-graduation-cap nav__icon"></i>Education
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#portfolio" class="nav__link">
+              <i class="uil uil-scenery nav__icon"></i>Projects
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">
+              <i class="uil uil-message nav__icon"></i>Contact
+            </a>
+          </li>
+        </ul>
+        <i class="uil uil-times nav__close" id="nav-close"></i>
+      </div>
+
+      <div class="nav__btns">
+        <i class="uil uil-moon change-theme" id="theme-button"></i>
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="uil uil-apps"></i>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- ========== HOME ========== -->
+    <section class="home section" id="home">
+      <div class="home__container container grid">
+        <!-- Left: Text -->
+        <div class="home__content-left">
+          <div class="home__eyebrow reveal">
+            <span class="home__eyebrow-dot"></span>
+            <span data-content="home.eyebrow">Available for Opportunities</span>
+          </div>
+
+          <h1 class="home__title reveal delay-1">
+            Hi, I'm <span class="gradient-text" data-content="home.name">Madesh S</span>
+          </h1>
+
+          <div class="home__typewriter-wrap reveal delay-2">
+            <span class="home__typewriter-prefix" data-content="home.prefix">I'm a&nbsp;</span>
+            <span id="typewriter"></span>
+            <span class="cursor"></span>
+          </div>
+
+          <p class="home__description reveal delay-3" data-content="home.description">
+            An B.Tech IT Graduate from<strong>Velammal Engineering College, Chennai</strong>, passionate
+            about building web applications and exploring Data Science &amp; Machine Learning.
+          </p>
+
+          <div class="home__cta reveal delay-4">
+            <a href="#contact" class="button" data-content="home.btn_contact">
+              Get In Touch <i class="uil uil-message button__icon"></i>
+            </a>
+            <a href="#portfolio" class="button button--ghost">
+              View Work <i class="uil uil-arrow-right button__icon"></i>
+            </a>
+          </div>
+
+          <div class="home__social reveal delay-5">
+            <a href="https://www.linkedin.com/in/s-madesh/" target="_blank" class="home__social-icon">
+              <i class="uil uil-linkedin-alt"></i>
+            </a>
+            <a href="https://github.com/madeshs10" target="_blank" class="home__social-icon">
+              <i class="uil uil-github-alt"></i>
+            </a>
+            <a href="mailto:madeshs1007@gmail.com" class="home__social-icon">
+              <i class="uil uil-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="home__img-wrap reveal-right">
+          <div class="home__img-container">
+            <div class="home__img-frame">
+              <img src="assets/img/Me2.webp" alt="Madesh S" class="home__img" />
+            </div>
+            <div class="home__img-deco"></div>
+
+            <div class="home__floating-badge home__floating-badge--1">
+              <span class="home__badge-icon">🎓</span>
+              <span data-content="about.grad_badge">B.Tech IT · 2026</span>
+            </div>
+            <div class="home__floating-badge home__floating-badge--2">
+              <span class="home__badge-icon">⭐</span>
+              <span data-content="about.cgpa_badge">CGPA 7.64</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="home__scroll">
+        <a href="#about" class="home__scroll-button">
+          <i class="uil uil-mouse-alt home__scroll-mouse"></i>
+          <span class="home__scroll-name">Scroll down</span>
+          <i class="uil uil-arrow-down home__scroll-arrow"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <span class="section__label reveal">Who I Am</span>
+      <h2 class="section__title reveal delay-1">About Me</h2>
+      <span class="section__subtitle reveal delay-2">My introduction</span>
+
+      <div class="about__container container grid">
+        <div class="about__img-container reveal-left">
+          <div class="about__img-frame">
+            <img src="assets/img/Madesh_S.jpeg" alt="Madesh S" class="about__img" />
+          </div>
+          <div class="about__img-deco"></div>
+        </div>
+
+        <div class="about__data reveal-right">
+          <p class="about__description" data-content="about.bio">
+            A good team player, who wants to be a successful professional in a globally respected company, achieve the
+            objectives of the company with honesty and fairness and to continuously upgrade my knowledge and skills. I
+            have a strong foundation in programming, web development, and data science with hands-on project experience.
+          </p>
+
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-value" data-content="about.cgpa">7.64</span>
+              <span class="about__stat-label">CGPA</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-value" data-content="about.projects">07</span>
+              <span class="about__stat-label">Projects</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-value" data-content="about.publications">02</span>
+              <span class="about__stat-label">Publications</span>
+            </div>
+          </div>
+
+          <div class="about__buttons">
+            <a download="" href="assets/Madesh Resume.pdf" class="button">
+              Download CV <i class="uil uil-download-alt button__icon"></i>
+            </a>
+            <a href="#contact" class="button button--ghost">
+              Contact Me <i class="uil uil-message button__icon"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="skills section" id="skills">
+      <span class="section__label reveal">What I Know</span>
+      <h2 class="section__title reveal delay-1">Skills</h2>
+      <span class="section__subtitle reveal delay-2">My technical level</span>
+
+      <div class="skills__container container grid">
+
+        <!-- Card 1: Programming Languages (open by default) -->
+        <div class="skills__card skills__open reveal delay-1">
+          <div class="skills__header">
+            <div class="skills__icon">
+              <i class="uil uil-brackets-curly"></i>
+            </div>
+            <h3 class="skills__title">Programming Languages</h3>
+            <i class="uil uil-angle-down skills__arrow"></i>
+          </div>
+          <div class="skills__list">
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">JavaScript</span>
+                <span class="skills__percentage-label">75%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="75%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">Python</span>
+                <span class="skills__percentage-label">70%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="70%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">Java</span>
+                <span class="skills__percentage-label">60%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="60%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: IT Constructs -->
+        <div class="skills__card skills__close reveal delay-2">
+          <div class="skills__header">
+            <div class="skills__icon">
+              <i class="uil uil-server-network"></i>
+            </div>
+            <h3 class="skills__title">IT Constructs</h3>
+            <i class="uil uil-angle-down skills__arrow"></i>
+          </div>
+          <div class="skills__list">
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">DBMS</span>
+                <span class="skills__percentage-label">80%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="80%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">DS &amp; Algorithms</span>
+                <span class="skills__percentage-label">70%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="70%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">OOP</span>
+                <span class="skills__percentage-label">75%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="75%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">Operating Systems</span>
+                <span class="skills__percentage-label">65%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="65%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Technologies -->
+        <div class="skills__card skills__close reveal delay-3">
+          <div class="skills__header">
+            <div class="skills__icon">
+              <i class="uil uil-layer-group"></i>
+            </div>
+            <h3 class="skills__title">Technologies</h3>
+            <i class="uil uil-angle-down skills__arrow"></i>
+          </div>
+          <div class="skills__list">
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">React</span>
+                <span class="skills__percentage-label">65%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="65%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">NodeJS</span>
+                <span class="skills__percentage-label">60%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="60%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">MySQL</span>
+                <span class="skills__percentage-label">75%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="75%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">Power BI &amp; Tableau</span>
+                <span class="skills__percentage-label">70%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="70%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">Git</span>
+                <span class="skills__percentage-label">72%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="72%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Web Dev -->
+        <div class="skills__card skills__close reveal delay-4">
+          <div class="skills__header">
+            <div class="skills__icon">
+              <i class="uil uil-globe"></i>
+            </div>
+            <h3 class="skills__title">Web Development</h3>
+            <i class="uil uil-angle-down skills__arrow"></i>
+          </div>
+          <div class="skills__list">
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">HTML</span>
+                <span class="skills__percentage-label">90%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="90%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">CSS</span>
+                <span class="skills__percentage-label">85%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="85%"></span>
+              </div>
+            </div>
+            <div class="skills__data">
+              <div class="skills__item-top">
+                <span class="skills__name">JavaScript (DOM)</span>
+                <span class="skills__percentage-label">75%</span>
+              </div>
+              <div class="skills__bar-bg">
+                <span class="skills__bar-fill" data-width="75%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== QUALIFICATION ========== -->
+    <section class="qualification__section section" id="qualification">
+      <span class="section__label reveal">My Journey</span>
+      <h2 class="section__title reveal delay-1">Education</h2>
+      <span class="section__subtitle reveal delay-2">My personal journey</span>
+
+      <div class="qualification__container">
+        <div class="qualification__timeline">
+
+          <!-- Item 1: High School -->
+          <div class="qual__item reveal delay-1">
+            <div class="qual__content">
+              <h3 class="qual__title">High School (10th)</h3>
+              <span class="qual__school">Velammal Mat Hr Sec School</span>
+              <div class="qual__date"><i class="uil uil-calendar-alt"></i> Until 2020</div>
+              <span class="qual__detail-btn services__button">
+                View Details <i class="uil uil-arrow-right button__icon"></i>
+              </span>
+              <div class="services__modal">
+                <div class="services__modal-content">
+                  <h4 class="services__modal-title">Class 10th</h4>
+                  <i class="uil uil-times services__modal-close"></i>
+                  <ul class="services__modal-services">
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__moda-icon"></i>
+                      <p>Subjects: Tamil, English, Mathematics, Science, Social Science.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__moda-icon"></i>
+                      <p>Scored 68.4%</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="qual__center">
+              <div class="qual__node"></div>
+            </div>
+            <div class="qual__spacer"></div>
+          </div>
+
+          <!-- Item 2: 12th -->
+          <div class="qual__item reveal delay-2">
+            <div class="qual__spacer"></div>
+            <div class="qual__center">
+              <div class="qual__node"></div>
+            </div>
+            <div class="qual__content">
+              <h3 class="qual__title">Higher Secondary (12th)</h3>
+              <span class="qual__school">Velammal Mat Hr Sec School</span>
+              <div class="qual__date"><i class="uil uil-calendar-alt"></i> Until 2022</div>
+              <span class="qual__detail-btn services__button">
+                View Details <i class="uil uil-arrow-right button__icon"></i>
+              </span>
+              <div class="services__modal">
+                <div class="services__modal-content">
+                  <h4 class="services__modal-title">Class 12th</h4>
+                  <i class="uil uil-times services__modal-close"></i>
+                  <ul class="services__modal-services">
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__moda-icon"></i>
+                      <p>Subjects: French, English, Physics, Chemistry, Computer Science, Mathematics.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__moda-icon"></i>
+                      <p>Scored 79%</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: College -->
+          <div class="qual__item reveal delay-3">
+            <div class="qual__content">
+              <h3 class="qual__title">B.Tech — Information Technology</h3>
+              <span class="qual__school">Velammal Engineering College, Chennai</span>
+              <div class="qual__date"><i class="uil uil-calendar-alt"></i> 2022 – 2026</div>
+              <span class="qual__detail-btn services__button">
+                View Details <i class="uil uil-arrow-right button__icon"></i>
+              </span>
+              <div class="services__modal">
+                <div class="services__modal-content">
+                  <h4 class="services__modal-title">College Summary</h4>
+                  <i class="uil uil-times services__modal-close"></i>
+                  <ul class="services__modal-services">
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>Studied core subjects of IT including DSA, Design Analysis and Algorithm, Operating Systems,
+                        and Computer Architecture.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>Scored an aggregate of 7.64 CGPA till now.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>Completed VAC on Power BI and Tableau on 2024 at Imarticus Learning.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>Certification in "Exploring Blockchain" Workshop.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>In-plant Training at Soft Media ERP Pvt. Ltd — Exposed to HTML, CSS, JavaScript.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>Internship at Virtual Techz — Domain: Data Science and Machine Learning.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>JavaScript Certification — "Unlocking the Power of JavaScript" by Scaler Topics.</p>
+                    </li>
+                    <li class="services__modal-service">
+                      <i class="uil uil-check-circle services__modal-icon"></i>
+                      <p>Google AI Essentials Course Certification — authorized by Google on Coursera.</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="qual__center">
+              <div class="qual__node"></div>
+            </div>
+            <div class="qual__spacer"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="portfolio section" id="portfolio">
+      <span class="section__label reveal">What I've Built</span>
+      <h2 class="section__title reveal delay-1">Projects</h2>
+      <span class="section__subtitle reveal delay-2">Most recent work</span>
+
+      <div class="portfolio__grid container">
+
+        <!-- Project 1 -->
+        <div class="portfolio__card reveal delay-1">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/lovely-movies-ss.jpg" alt="Movie Ratings" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">View Project</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">HTML · CSS · JS · API</span>
+            <h3 class="portfolio__title">Movie Ratings</h3>
+            <p class="portfolio__description">A web app that allows users to search for and rate their favorite movies
+              using the OMDb API. Features detailed film info, intuitive interface, and community-driven ratings.</p>
+            <div class="portfolio__links">
+              <a href="https://github.com/madeshs10/Madesh_S" target="_blank"
+                class="button button--ghost button--small">
+                GitHub <i class="uil uil-github-alt button__icon"></i>
+              </a>
+              <a href="https://cheery-moxie-f09d86.netlify.app/" target="_blank" class="button button--small">
+                Live <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio__card reveal delay-2">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/Quote generator.png" alt="Random Quote Generator" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">View Project</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">HTML · CSS · JS</span>
+            <h3 class="portfolio__title">Random Quote Generator</h3>
+            <p class="portfolio__description">Displays inspirational quotes with options to listen, copy, or share on
+              social media. Built with an elegant design and simple interactive interface.</p>
+            <div class="portfolio__links">
+              <a href="https://github.com/madeshs10/Madesh_S" target="_blank"
+                class="button button--ghost button--small">
+                GitHub <i class="uil uil-github-alt button__icon"></i>
+              </a>
+              <a href="https://favouriterandomquotes.netlify.app/" target="_blank" class="button button--small">
+                Live <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio__card reveal delay-3">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/Ai_Summarizer.png" alt="AI Article Summarizer" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">View Project</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">React · OpenAI GPT-4</span>
+            <h3 class="portfolio__title">Sumz — AI Article Summarizer</h3>
+            <p class="portfolio__description">A smart open-source tool leveraging OpenAI's GPT-4 to transform long
+              articles into clear, concise summaries for faster information consumption.</p>
+            <div class="portfolio__links">
+              <a href="https://github.com/madeshs10/Madesh_S" target="_blank"
+                class="button button--ghost button--small">
+                GitHub <i class="uil uil-github-alt button__icon"></i>
+              </a>
+              <a href="https://imaginative-pixie-bef906.netlify.app/" target="_blank" class="button button--small">
+                Live <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="portfolio__card reveal delay-1">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/Portfolio.png" alt="Portfolio Website" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">View Project</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">HTML · CSS · JS</span>
+            <h3 class="portfolio__title">Portfolio Website</h3>
+            <p class="portfolio__description">A responsive, modern portfolio website designed to showcase skills,
+              projects, and background in a clean and professional format for employers and collaborators.</p>
+            <div class="portfolio__links">
+              <a href="https://github.com/madeshs10/Madesh_S" target="_blank"
+                class="button button--ghost button--small">
+                GitHub <i class="uil uil-github-alt button__icon"></i>
+              </a>
+              <a href="https://myportfoliomadesh.netlify.app/" target="_blank" class="button button--small">
+                Live <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="portfolio__card reveal delay-2">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/bg_remover.png" alt="Background Remover" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">View Project</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">HTML · CSS · JS</span>
+            <h3 class="portfolio__title">Background Remover</h3>
+            <p class="portfolio__description">A web app that lets users easily remove image backgrounds. Upload a photo
+              and get a clean result instantly — great for profile photos and product images.</p>
+            <div class="portfolio__links">
+              <a href="https://github.com/madeshs10/Madesh_S" target="_blank"
+                class="button button--ghost button--small">
+                GitHub <i class="uil uil-github-alt button__icon"></i>
+              </a>
+              <a href="https://earnest-cassata-1b5341.netlify.app/" target="_blank" class="button button--small">
+                Live <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="portfolio__card reveal delay-3">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/Art_Senti.png" alt="Artifact Sentinel" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">Read Paper</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">IoT · ESP32-CAM · PIR · Research</span>
+            <h3 class="portfolio__title">Publication — Artifact Sentinel</h3>
+            <p class="portfolio__description">A real-time IoT system for artifact safety using PIR motion sensors,
+              ESP32-CAM, and buzzer alerts. Transmits snapshots to authorities upon unauthorized movement detection.</p>
+            <div class="portfolio__links">
+              <a href="https://www.researchgate.net/profile/Nalayini-C-M/publication/393860509_Artifact_Sentinel_A_Real-Time_IoT_System_for_Artifact_Safety_and_Conservation/links/687df809b3294610e9b8c124/Artifact-Sentinel-A-Real-Time-IoT-System-for-Artifact-Safety-and-Conservation.pdf"
+                target="_blank" class="button button--small">
+                Research Paper <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="portfolio__card reveal delay-1" style="grid-column: 1 / -1; max-width: 520px; margin: 0 auto;">
+          <div class="portfolio__img-wrap">
+            <img src="assets/img/Digital_Twin.png" alt="School Digital Twins" class="portfolio__img" />
+            <div class="portfolio__img-overlay">
+              <span class="portfolio__overlay-text">Read Paper</span>
+            </div>
+          </div>
+          <div class="portfolio__body">
+            <span class="portfolio__tag">AI · IoT · Blockchain · Research</span>
+            <h3 class="portfolio__title">Publication — School Digital Twins</h3>
+            <p class="portfolio__description">An AI-powered School Digital Twin system with IoT sensors, cameras, and
+              blockchain smart contracts to create dynamic virtual replicas of classrooms for adaptive education.</p>
+            <div class="portfolio__links">
+              <a href="https://www.researchgate.net/profile/Nalayini-C-M/publication/393724878_Role_of_Artificial_Intelligence_in_Enhancing_School_Digital_Twins/links/687723cbdd6b84447df8e52a/Role-of-Artificial-Intelligence-in-Enhancing-School-Digital-Twins.pdf"
+                target="_blank" class="button button--small">
+                Research Paper <i class="uil uil-external-link-alt button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <span class="section__label reveal">Get In Touch</span>
+      <h2 class="section__title reveal delay-1">Contact Me</h2>
+      <span class="section__subtitle reveal delay-2">Let's work together</span>
+
+      <div class="contact__container container grid">
+        <!-- Info Panel -->
+        <div class="contact__info-wrap reveal-left">
+          <h3 class="contact__info-title">Let's Talk!</h3>
+          <p class="contact__info-text" data-content="contact.intro">
+            I'm currently open to internships, freelance work, and entry-level positions. Feel free to reach out — I'd
+            love to connect!
+          </p>
+
+          <div class="contact__item">
+            <div class="contact__item-icon"><i class="uil uil-calling"></i></div>
+            <div>
+              <span class="contact__item-label">Phone</span>
+              <span class="contact__item-value" data-content="contact.phone">9487053328</span>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon"><i class="uil uil-envelope"></i></div>
+            <div>
+              <span class="contact__item-label">Email</span>
+              <span class="contact__item-value" data-content="contact.email">madeshs1007@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon"><i class="uil uil-map-marker"></i></div>
+            <div>
+              <span class="contact__item-label">Location</span>
+              <span class="contact__item-value" data-content="contact.location">Chennai, Tamilnadu, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact__form reveal-right">
+          <h4 class="contact__form-title">Send a Message</h4>
+          <form id="contact-form">
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="user-name">Name</label>
+                <input type="text" id="user-name" name="user_name" class="form__input" placeholder="Your name"
+                  required />
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="user-email">Email</label>
+                <input type="email" id="user-email" name="user_email" class="form__input" placeholder="Your email"
+                  required />
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="user-message">Message</label>
+              <textarea id="user-message" name="message" class="form__textarea" rows="6"
+                placeholder="What's on your mind?" required></textarea>
+            </div>
+            <button type="submit" class="button form__submit">
+              Send Message <i class="uil uil-message button__icon"></i>
+            </button>
+            <div id="form-toast" class="form__toast"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__container container grid">
+      <div>
+        <a href="#" class="footer__logo">Madesh S</a>
+        <p class="footer__desc">B.Tech IT Student passionate about web development, data science, and building
+          innovative solutions.</p>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/in/s-madesh/" target="_blank" class="footer__social-link">
+            <i class="uil uil-linkedin-alt"></i>
+          </a>
+          <a href="https://github.com/madeshs10" target="_blank" class="footer__social-link">
+            <i class="uil uil-github-alt"></i>
+          </a>
+          <a href="mailto:madeshs1007@gmail.com" class="footer__social-link">
+            <i class="uil uil-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer__heading">Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="#home" class="footer__link">Home</a></li>
+          <li><a href="#about" class="footer__link">About</a></li>
+          <li><a href="#skills" class="footer__link">Skills</a></li>
+          <li><a href="#qualification" class="footer__link">Education</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__heading">More</h4>
+        <ul class="footer__links">
+          <li><a href="#portfolio" class="footer__link">Projects</a></li>
+          <li><a href="#contact" class="footer__link">Contact</a></li>
+          <li><a href="assets/Madesh Resume.pdf" download class="footer__link">Download CV</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>Designed &amp; Built with <span>♥</span> by Madesh S &copy; 2026</p>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" class="scrollup" id="scroll-up">
+    <i class="uil uil-arrow-up"></i>
+  </a>
+
+  <!-- CMS Content Loader -->
+  <script src="assets/content-loader.js"></script>
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="https://kit.fontawesome.com/2205d59d52.js" crossorigin="anonymous"></script>
+  <script src="assets/ptj.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+{
+  "list": [
+    {
+      "title": "Movie Ratings",
+      "tags": "HTML · CSS · JS · API",
+      "description": "A web app that allows users to search for and rate their favorite movies using the OMDb API. Features detailed film info, intuitive interface, and community-driven ratings.",
+      "image": "assets/img/lovely-movies-ss.jpg",
+      "alt": "Movie Ratings",
+      "overlay": "View Project",
+      "github": "https://github.com/madeshs10/Madesh_S",
+      "live": "https://cheery-moxie-f09d86.netlify.app/",
+      "paper": ""
+    },
+    {
+      "title": "Random Quote Generator",
+      "tags": "HTML · CSS · JS",
+      "description": "Displays inspirational quotes with options to listen, copy, or share on social media. Built with an elegant design and simple interactive interface.",
+      "image": "assets/img/Quote generator.png",
+      "alt": "Random Quote Generator",
+      "overlay": "View Project",
+      "github": "https://github.com/madeshs10/Madesh_S",
+      "live": "https://favouriterandomquotes.netlify.app/",
+      "paper": ""
+    },
+    {
+      "title": "Sumz — AI Article Summarizer",
+      "tags": "React · OpenAI GPT-4",
+      "description": "A smart open-source tool leveraging OpenAI's GPT-4 to transform long articles into clear, concise summaries for faster information consumption.",
+      "image": "assets/img/Ai_Summarizer.png",
+      "alt": "AI Article Summarizer",
+      "overlay": "View Project",
+      "github": "https://github.com/madeshs10/Madesh_S",
+      "live": "https://imaginative-pixie-bef906.netlify.app/",
+      "paper": ""
+    },
+    {
+      "title": "Portfolio Website",
+      "tags": "HTML · CSS · JS",
+      "description": "A responsive, modern portfolio website designed to showcase skills, projects, and background in a clean and professional format for employers and collaborators.",
+      "image": "assets/img/Portfolio.png",
+      "alt": "Portfolio Website",
+      "overlay": "View Project",
+      "github": "https://github.com/madeshs10/Madesh_S",
+      "live": "https://myportfoliomadesh.netlify.app/",
+      "paper": ""
+    },
+    {
+      "title": "Background Remover",
+      "tags": "HTML · CSS · JS",
+      "description": "A web app that lets users easily remove image backgrounds. Upload a photo and get a clean result instantly — great for profile photos and product images.",
+      "image": "assets/img/bg_remover.png",
+      "alt": "Background Remover",
+      "overlay": "View Project",
+      "github": "https://github.com/madeshs10/Madesh_S",
+      "live": "https://earnest-cassata-1b5341.netlify.app/",
+      "paper": ""
+    },
+    {
+      "title": "Publication — Artifact Sentinel",
+      "tags": "IoT · ESP32-CAM · PIR · Research",
+      "description": "A real-time IoT system for artifact safety using PIR motion sensors, ESP32-CAM, and buzzer alerts. Transmits snapshots to authorities upon unauthorized movement detection.",
+      "image": "assets/img/Art_Senti.png",
+      "alt": "Artifact Sentinel",
+      "overlay": "Read Paper",
+      "github": "",
+      "live": "",
+      "paper": "https://www.researchgate.net/profile/Nalayini-C-M/publication/393860509_Artifact_Sentinel_A_Real-Time_IoT_System_for_Artifact_Safety_and_Conservation/links/687df809b3294610e9b8c124/Artifact-Sentinel-A-Real-Time-IoT-System-for-Artifact-Safety-and-Conservation.pdf"
+    },
+    {
+      "title": "Publication — School Digital Twins",
+      "tags": "AI · IoT · Blockchain · Research",
+      "description": "An AI-powered School Digital Twin system with IoT sensors, cameras, and blockchain smart contracts to create dynamic virtual replicas of classrooms for adaptive education.",
+      "image": "assets/img/Digital_Twin.png",
+      "alt": "School Digital Twins",
+      "overlay": "Read Paper",
+      "github": "",
+      "live": "",
+      "paper": "https://www.researchgate.net/profile/Nalayini-C-M/publication/393724878_Role_of_Artificial_Intelligence_in_Enhancing_School_Digital_Twins/links/687723cbdd6b84447df8e52a/Role-of-Artificial-Intelligence-in-Enhancing-School-Digital-Twins.pdf"
+    }
+  ]
+}

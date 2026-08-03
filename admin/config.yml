@@ -1,0 +1,121 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/img"
+public_folder: "/assets/img"
+
+# Save all content as a single JSON file
+collections:
+  - name: "portfolio"
+    label: "Portfolio Content"
+    files:
+
+      # ── HOME SECTION ───────────────────────────────────────────
+      - name: "home"
+        label: "🏠 Home"
+        file: "content/home.json"
+        format: json
+        fields:
+          - { label: "Eyebrow Text", name: "eyebrow", widget: "string", default: "Available for Opportunities" }
+          - { label: "Name", name: "name", widget: "string", default: "Madesh S" }
+          - { label: "Short Description", name: "description", widget: "text", default: "An B.Tech IT Graduate from Velammal Engineering College, Chennai, passionate about building web applications and exploring Data Science & Machine Learning." }
+          - label: "Typewriter Roles"
+            name: "roles"
+            widget: "list"
+            field: { label: "Role", name: "role", widget: "string" }
+            default: ["IT Student", "Web Developer", "Data Science Enthusiast", "Problem Solver"]
+
+      # ── ABOUT SECTION ──────────────────────────────────────────
+      - name: "about"
+        label: "👤 About"
+        file: "content/about.json"
+        format: json
+        fields:
+          - { label: "Bio Paragraph", name: "bio", widget: "text", default: "A good team player, who wants to be a successful professional in a globally respected company, achieve the objectives of the company with honesty and fairness and to continuously upgrade my knowledge and skills." }
+          - { label: "CGPA", name: "cgpa", widget: "string", default: "7.64" }
+          - { label: "Projects Count", name: "projects", widget: "string", default: "07" }
+          - { label: "Publications Count", name: "publications", widget: "string", default: "02" }
+          - { label: "CGPA Badge Text", name: "cgpa_badge", widget: "string", default: "CGPA 7.64" }
+          - { label: "Graduation Year Badge", name: "grad_badge", widget: "string", default: "B.Tech IT · 2026" }
+
+      # ── SKILLS SECTION ─────────────────────────────────────────
+      - name: "skills"
+        label: "📊 Skills"
+        file: "content/skills.json"
+        format: json
+        fields:
+          - label: "Programming Languages"
+            name: "programming"
+            widget: "list"
+            fields:
+              - { label: "Skill Name", name: "name", widget: "string" }
+              - { label: "Percentage (e.g. 75%)", name: "percent", widget: "string" }
+            default:
+              - { name: "JavaScript", percent: "75%" }
+              - { name: "Python", percent: "70%" }
+              - { name: "Java", percent: "60%" }
+          - label: "IT Constructs"
+            name: "itconstructs"
+            widget: "list"
+            fields:
+              - { label: "Skill Name", name: "name", widget: "string" }
+              - { label: "Percentage (e.g. 80%)", name: "percent", widget: "string" }
+            default:
+              - { name: "DBMS", percent: "80%" }
+              - { name: "DS & Algorithms", percent: "70%" }
+              - { name: "OOP", percent: "75%" }
+              - { name: "Operating Systems", percent: "65%" }
+          - label: "Technologies"
+            name: "technologies"
+            widget: "list"
+            fields:
+              - { label: "Skill Name", name: "name", widget: "string" }
+              - { label: "Percentage (e.g. 65%)", name: "percent", widget: "string" }
+            default:
+              - { name: "React", percent: "65%" }
+              - { name: "NodeJS", percent: "60%" }
+              - { name: "MySQL", percent: "75%" }
+              - { name: "Power BI & Tableau", percent: "70%" }
+              - { name: "Git", percent: "72%" }
+          - label: "Web Development"
+            name: "webdev"
+            widget: "list"
+            fields:
+              - { label: "Skill Name", name: "name", widget: "string" }
+              - { label: "Percentage (e.g. 90%)", name: "percent", widget: "string" }
+            default:
+              - { name: "HTML", percent: "90%" }
+              - { name: "CSS", percent: "85%" }
+              - { name: "JavaScript (DOM)", percent: "75%" }
+
+      # ── PROJECTS SECTION ───────────────────────────────────────
+      - name: "projects"
+        label: "💼 Projects"
+        file: "content/projects.json"
+        format: json
+        fields:
+          - label: "Projects"
+            name: "list"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Tags (e.g. HTML · CSS · JS)", name: "tags", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Image path (e.g. assets/img/project.jpg)", name: "image", widget: "string" }
+              - { label: "Image Alt Text", name: "alt", widget: "string" }
+              - { label: "Overlay Label (e.g. View Project)", name: "overlay", widget: "string", default: "View Project" }
+              - { label: "GitHub URL", name: "github", widget: "string", required: false }
+              - { label: "Live URL", name: "live", widget: "string", required: false }
+              - { label: "Paper URL (for publications)", name: "paper", widget: "string", required: false }
+
+      # ── CONTACT SECTION ────────────────────────────────────────
+      - name: "contact"
+        label: "📬 Contact"
+        file: "content/contact.json"
+        format: json
+        fields:
+          - { label: "Phone", name: "phone", widget: "string", default: "9487053328" }
+          - { label: "Email", name: "email", widget: "string", default: "madeshs1007@gmail.com" }
+          - { label: "Location", name: "location", widget: "string", default: "Chennai, Tamilnadu, India" }
+          - { label: "Intro Text", name: "intro", widget: "text", default: "I'm currently open to internships, freelance work, and entry-level positions. Feel free to reach out — I'd love to connect!" }
